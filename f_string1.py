@@ -1,0 +1,6 @@
+print("He said,\"Python is awesome!\"")
+print('He said,"Python is awesome!"')
+print("welcome to Hexa united mass\nHindu Mass\nNiramish khabar")
+print("iteam\tPrice")
+print("berger\t250")
+print("Pizza\t500")
